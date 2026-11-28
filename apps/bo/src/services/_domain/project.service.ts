@@ -9,7 +9,7 @@ import { Locale } from '@/types/_core/setting.type';
 import { IProject, IProjectInput } from '@/types/_domain/project.type';
 import { uploadFormFiles, uploadUpdatedFormFiles } from '@/utils/_core/file.utils';
 import { setValues, toJSONWithId } from '@/utils/_core/parse.utils';
-import { setProjectDateRangeToDateStartAndEnd } from '@/utils/_domain/project.utils';
+import { getProjectDeliveryAttributes, setProjectDateRangeToDateStartAndEnd } from '@/utils/_domain/project.utils';
 import { projectCodec } from '@/validations/_domain/project.validations';
 
 const PROJECT_GALLERY_FIELDS = ['images'];
@@ -78,6 +78,7 @@ export const saveProject = async ({
     ...values,
     ...uploadValues,
     editorFiles: editorTempFiles,
+    ...getProjectDeliveryAttributes(values),
     translated: projectCodec.decode(values),
   };
 

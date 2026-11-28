@@ -94,29 +94,7 @@
     "projects": {
       "eyebrow": "Projects",
       "title": "Products delivered at a fixed price.",
-      "all": "See all projects",
-      "screenshot": "Product screenshot",
-      "weeks": "weeks",
-      "supports": {
-        "mobile": "Mobile",
-        "backOffice": "Back office",
-        "webApp": "Web app",
-        "website": "Website"
-      },
-      "items": {
-        "1": {
-          "eyebrow": "Delivery",
-          "summary": "Meal delivery app for an Antananarivo startup, with a back office to follow orders and couriers."
-        },
-        "2": {
-          "eyebrow": "Health",
-          "summary": "Online appointment booking for medical practices, with a management area for practitioners."
-        },
-        "3": {
-          "eyebrow": "Travel",
-          "summary": "Showcase site for a tour operator: tours, gallery, quote request form."
-        }
-      }
+      "all": "See all projects"
     },
     "simulator": {
       "eyebrow": "Price simulator",

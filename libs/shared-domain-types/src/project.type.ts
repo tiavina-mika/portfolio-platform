@@ -1,4 +1,4 @@
-import type { ISEOFields } from '@shared/types';
+import type { ISEOFields, OfferIncludeEnum } from '@shared/types';
 
 export interface IProjectTranslatedFields extends ISEOFields {
   description?: string;
@@ -10,4 +10,10 @@ export interface IProjectTranslatedFields extends ISEOFields {
 
 export interface IProjectUrl {
   url: string;
+}
+
+// what was delivered on one support of a project, and how many screens it took
+export interface IProjectDelivery {
+  support: OfferIncludeEnum;
+  screens: number;
 }

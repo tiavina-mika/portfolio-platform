@@ -1,9 +1,10 @@
 import { ReactNode } from 'react';
 
-import ScreenshotPlaceholder from '@/components/ScreenshotPlaceholder';
 import {
   Card, CardContent, CardDescription, CardEyebrow, CardHeader, CardTitle,
 } from '@/components/ui/Card';
+
+import ProjectScreenshot from './ProjectScreenshot';
 
 export type ProjectFact = {
   label: string;
@@ -16,10 +17,15 @@ type Props = {
   /**
    * The field of the project, above its name: "Delivery", "Health"
    */
-  eyebrow: string;
+  eyebrow?: string;
   summary: string;
+  imageUrl?: string;
   /**
-   * What the placeholder says it stands for: "Product screenshot"
+   * What the screenshot shows
+   */
+  screenshotAlt: string;
+  /**
+   * What the placeholder says it stands for, without a screenshot: "Product screenshot"
    */
   screenshotLabel: string;
   /**
@@ -32,18 +38,18 @@ type Props = {
  * A delivered project: its field, name and summary, its screenshot, then the facts of its scope
  */
 const ProjectCard = ({
-  name, eyebrow, summary, screenshotLabel, facts,
+  name, eyebrow, summary, imageUrl, screenshotAlt, screenshotLabel, facts,
 }: Props) => (
   <Card as="article" className="h-full">
     <CardHeader>
       <div>
-        <CardEyebrow>{eyebrow}</CardEyebrow>
+        {eyebrow && <CardEyebrow>{eyebrow}</CardEyebrow>}
         <CardTitle gutterBottom={false} level={2}>{name}</CardTitle>
         <CardDescription>{summary}</CardDescription>
       </div>
     </CardHeader>
     <CardContent className="flex-1 gap-5">
-      <ScreenshotPlaceholder label={screenshotLabel} />
+      <ProjectScreenshot alt={screenshotAlt} imageUrl={imageUrl} placeholder={screenshotLabel} />
       <dl className="m-0 grid">
         {facts.map(fact => (
           <div

@@ -1,16 +1,35 @@
-// the supports a project is delivered on: a website, a web app, a mobile app, a back office
-export type ProjectSupportType = 'web' | 'app' | 'mobile' | 'bo';
+
+import type { Locale } from '@/i18n/config';
+import type { IFileCloud } from '@/types/app.type';
+import type { IProjectDelivery, IProjectTranslatedFields } from '@shared/domain-types';
 
 /**
- * A delivered project of the projects page. Its texts (field, summary, price) are translated:
- * they live in the `ProjectsPage` messages under the `id` of the project.
+ * A project as the database answers it. What was delivered is optional: a project can be published
+ * before it is filled in.
+ */
+export interface IProjectRecord {
+  id: string;
+  translated: Record<Locale, IProjectTranslatedFields>;
+  previewImage?: IFileCloud;
+  image?: IFileCloud;
+  types?: string[];
+  deliverables?: IProjectDelivery[];
+  leadTimeWeeks?: number;
+  // in euros
+  price?: number;
+}
+
+/**
+ * A delivered project, in the language of the page
  */
 export interface IProject {
   id: string;
   name: string;
-  supports: ProjectSupportType[];
-  // number of screens delivered on each support the project holds
-  screens: Partial<Record<ProjectSupportType, number>>;
-  // delivery lead time
-  weeks: number;
+  summary: string;
+  // the kind of project, a key of the `ProjectsPage.types` messages
+  type?: string;
+  imageUrl?: string;
+  deliverables: IProjectDelivery[];
+  leadTimeWeeks?: number;
+  price?: number;
 }

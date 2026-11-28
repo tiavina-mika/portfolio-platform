@@ -1,19 +1,26 @@
 import { useTranslations } from 'next-intl';
+import { ReactNode } from 'react';
 
 import CtaBand from '@/components/layouts/CtaBand';
 import PageSection from '@/components/layouts/PageSection';
 import HomeHero from '@/containers/home/hero/HomeHero';
 import HomeIncluded from '@/containers/home/included/HomeIncluded';
 import HomeProcess from '@/containers/home/process/HomeProcess';
-import HomeProjects from '@/containers/home/projects/HomeProjects';
 import HomeSupports from '@/containers/home/supports/HomeSupports';
 import { ROUTES } from '@/i18n/routes';
+
+type Props = {
+  /**
+   * The latest delivered projects, which load their own data
+   */
+  projects: ReactNode;
+};
 
 /**
  * The home page layout: the order of the sections, ending with the invitation to the simulator and the
  * call to ask for a firm quote
  */
-const HomePage = () => {
+const HomePage = ({ projects }: Props) => {
   const t = useTranslations('Home');
 
   return (
@@ -22,7 +29,7 @@ const HomePage = () => {
       <HomeSupports />
       <HomeIncluded />
       <HomeProcess />
-      <HomeProjects />
+      {projects}
       <PageSection aria-labelledby="home-simulator-title" id="simulator">
         <CtaBand
           cta={{ label: t('simulator.cta'), href: ROUTES.simulator }}

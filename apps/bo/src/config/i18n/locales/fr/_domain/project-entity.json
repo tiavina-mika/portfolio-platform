@@ -78,6 +78,15 @@
     "form": {
       "classification": "Classification",
       "sectionsOrderHelper": "Les sections se remplissent dans n'importe quel ordre. Seuls le nom, le titre, la description et le contenu en français, l'image, au moins un type et une technologie sont obligatoires."
+    },
+    "delivery": {
+      "title": "Livraison",
+      "helper": "Ce que la carte du projet affiche sur le site Aldaron Labs. Un champ vide n’y apparaît pas.",
+      "screens": "Écrans livrés : {{support}}",
+      "leadTimeWeeks": "Délai (semaines)",
+      "price": "Prix (euros)",
+      "invalidWholeNumber": "Saisissez un nombre entier supérieur à 0",
+      "invalidPrice": "Saisissez un montant supérieur à 0"
     }
   }
 }

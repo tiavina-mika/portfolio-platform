@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
+import Projects from '@/containers/project/Projects';
 import { locales, Locale } from '@/i18n/config';
 import { ROUTES } from '@/i18n/routes';
 import { OgCardLayoutEnum } from '@/types/og.type';
@@ -59,7 +60,7 @@ const ProjectsApp = async (props: Props) => {
 
   setRequestLocale(locale);
 
-  return <ProjectsPage />;
+  return <ProjectsPage projects={<Projects locale={locale} />} />;
 };
 
 export default ProjectsApp;

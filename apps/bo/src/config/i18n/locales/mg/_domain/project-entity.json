@@ -78,6 +78,15 @@
     "form": {
       "classification": "Sokajiana",
       "sectionsOrderHelper": "Azo fenoina amin'ny filaharana tianao ny fizarana. Ny anarana, ny lohateny, ny fanazavana ary ny votoaty amin'ny teny frantsay, ny sary, karazana iray sy teknolojia iray farafahakeliny ihany no tsy maintsy fenoina."
+    },
+    "delivery": {
+      "title": "Natolotra",
+      "helper": "Izay asehon’ny karatry ny tetikasa ao amin’ny tranokala Aldaron Labs. Tsy aseho ny efajoro banga.",
+      "screens": "Efijery natolotra: {{support}}",
+      "leadTimeWeeks": "Faharetany (herinandro)",
+      "price": "Vidiny (euro)",
+      "invalidWholeNumber": "Ampidiro isa feno mihoatra ny 0",
+      "invalidPrice": "Ampidiro vola mihoatra ny 0"
     }
   }
 }

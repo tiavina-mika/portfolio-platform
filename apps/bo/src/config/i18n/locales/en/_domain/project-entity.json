@@ -78,6 +78,15 @@
     "form": {
       "classification": "Classification",
       "sectionsOrderHelper": "Sections can be filled in any order. Only the French name, title, description and content, the image, at least one type and one technology are required."
+    },
+    "delivery": {
+      "title": "Delivery",
+      "helper": "What the project card shows on the Aldaron Labs website. An empty box is left out.",
+      "screens": "Screens delivered: {{support}}",
+      "leadTimeWeeks": "Lead time (weeks)",
+      "price": "Price (euros)",
+      "invalidWholeNumber": "Enter a whole number above 0",
+      "invalidPrice": "Enter an amount above 0"
     }
   }
 }

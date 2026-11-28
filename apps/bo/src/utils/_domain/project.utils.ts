@@ -7,7 +7,7 @@ import type { StatusDotColor } from '@/components/StatusDot';
 
 import i18n from '@/config/i18n';
 import { DEFAULT_TARGET } from '@/constants/_core/cms.constants';
-import { PROJECT_FIELDS, PROJECT_TYPES } from '@/constants/_domain/project.constants';
+import { PROJECT_FIELDS, PROJECT_SCREEN_FIELDS, PROJECT_TYPES } from '@/constants/_domain/project.constants';
 import { ISelectOption } from '@/types/_core/app.type';
 import { IFileCloud } from '@/types/_core/file.type';
 import { IProject, IProjectInput, ProjectStatusEnum } from '@/types/_domain/project.type';
@@ -77,6 +77,30 @@ const getProjectImagesInitialValues = async (project: IProject) => {
 };
 
 /**
+ * what a project delivered, read back into the text boxes of the form
+ */
+const getProjectDeliveryInitialValues = (project: IProject) => ({
+  ...Object.fromEntries(PROJECT_SCREEN_FIELDS.map(({ name, support }) => [
+    name,
+    String(project.deliverables?.find((delivery) => delivery.support === support)?.screens ?? ''),
+  ])),
+  leadTimeWeeks: String(project.leadTimeWeeks ?? ''),
+  price: String(project.price ?? ''),
+});
+
+/**
+ * what the form says a project delivered, in the shape it is stored: one entry per support with
+ * screens, and numbers. An empty box gives an empty string, which removes the stored value.
+ */
+export const getProjectDeliveryAttributes = (values: IProjectInput) => ({
+  deliverables: PROJECT_SCREEN_FIELDS
+    .filter(({ name }) => Number(values[name]) > 0)
+    .map(({ name, support }) => ({ support, screens: Number(values[name]) })),
+  leadTimeWeeks: values.leadTimeWeeks ? Number(values.leadTimeWeeks) : '',
+  price: values.price ? Number(values.price) : '',
+});
+
+/**
  * project edition initial values
  * @param project the project being edited
  */
@@ -93,6 +117,7 @@ export const getProjectEditionInitialValues = async (
     target: project.target ?? DEFAULT_TARGET,
     ...imagesFields,
     ...projectCodec.encode(project.translated as Record<string, any>),
+    ...getProjectDeliveryInitialValues(project),
     dateRange: [
       project.dateStart ? dayjs(getParseDateValue(project.dateStart)) : null,
       project.dateEnd ? dayjs(getParseDateValue(project.dateEnd)) : null,

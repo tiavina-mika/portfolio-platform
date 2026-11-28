@@ -1,5 +1,7 @@
 import { setRequestLocale } from 'next-intl/server';
+import { Suspense } from 'react';
 
+import HomeProjectsData from '@/containers/home/projects/HomeProjectsData';
 import { Locale } from '@/i18n/config';
 
 import HomePage from './HomePage';
@@ -20,7 +22,15 @@ const HomeApp = async (props: Props) => {
 
   setRequestLocale(locale);
 
-  return <HomePage />;
+  return (
+    <HomePage
+      projects={(
+        <Suspense fallback={null}>
+          <HomeProjectsData locale={locale} />
+        </Suspense>
+      )}
+    />
+  );
 };
 
 export default HomeApp;

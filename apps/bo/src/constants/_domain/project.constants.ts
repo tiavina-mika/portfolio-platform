@@ -1,3 +1,4 @@
+import { OfferIncludeEnum } from '@shared/types';
 import { PROJECT_SINGLE_IMAGE_FIELDS } from '@shared/validations';
 import { capitalize } from 'string-ts';
 
@@ -52,6 +53,17 @@ export const PROJECT_FIELDS = [
   'technologies',
 ];
 
+/*
+ * the screens delivered on each support, one box per support in the form of an Aldaron project; they
+ * are stored together in `deliverables`
+ */
+export const PROJECT_SCREEN_FIELDS = [
+  { name: 'staticWebsiteScreens', support: OfferIncludeEnum.STATIC_WEBSITE },
+  { name: 'webAppScreens', support: OfferIncludeEnum.WEB_APP },
+  { name: 'mobileScreens', support: OfferIncludeEnum.MOBILE },
+  { name: 'backOfficeScreens', support: OfferIncludeEnum.BACK_OFFICE },
+] as const;
+
 export const PROJECT_PROPERTIES = new Set([
   ...ALL_PAGE_FIELDS,
   ...PROJECT_FIELDS,
@@ -59,6 +71,9 @@ export const PROJECT_PROPERTIES = new Set([
   'images',
   'dateStart',
   'dateEnd',
+  'deliverables',
+  'leadTimeWeeks',
+  'price',
 ]);
 
 export const projectTranslatedFieldsObj: TranslatedFieldOption[] = [
@@ -98,7 +113,10 @@ export const PROJECT_FORM_SECTIONS: ICmsFormSections = {
     [CmsFormSectionEnum.SETTINGS]: ['active', 'society', 'website', 'youtube', 'dateRange'],
   },
   uncountedFields: {
-    [CmsFormSectionEnum.SETTINGS]: ['links', 'repositories', 'npm', 'codesandbox'],
+    [CmsFormSectionEnum.SETTINGS]: [
+      'links', 'repositories', 'npm', 'codesandbox',
+      ...PROJECT_SCREEN_FIELDS.map(({ name }) => name), 'leadTimeWeeks', 'price',
+    ],
   },
   labelKeys: {
     [CmsFormSectionEnum.CONTENT]: 'cms:content',

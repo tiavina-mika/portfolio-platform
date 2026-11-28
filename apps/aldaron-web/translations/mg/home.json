@@ -94,29 +94,7 @@
     "projects": {
       "eyebrow": "Asa vita",
       "title": "Vokatra natolotra amin'ny vidiny raikitra.",
-      "all": "Jereo ny asa vita rehetra",
-      "screenshot": "Sarin'ny efijery ny vokatra",
-      "weeks": "herinandro",
-      "supports": {
-        "mobile": "Finday",
-        "backOffice": "Back-office",
-        "webApp": "Application web",
-        "website": "Tranonkala"
-      },
-      "items": {
-        "1": {
-          "eyebrow": "Famatsiana",
-          "summary": "Application fanaterana sakafo ho an'ny startup any Antananarivo, miaraka amin'ny back-office hanaraha-maso ny kaomandy sy ny mpitatitra."
-        },
-        "2": {
-          "eyebrow": "Fahasalamana",
-          "summary": "Famandrihana fotoana an-tserasera ho an'ny biraon'ny dokotera, miaraka amin'ny toerana fitantanana ho an'ny dokotera."
-        },
-        "3": {
-          "eyebrow": "Dia",
-          "summary": "Tranonkala fampisehoana ho an'ny mpikarakara dia : tetezamita, galerie, taratasy fangatahana tolo-bidy."
-        }
-      }
+      "all": "Jereo ny asa vita rehetra"
     },
     "simulator": {
       "eyebrow": "Mpanao kajy vidiny",

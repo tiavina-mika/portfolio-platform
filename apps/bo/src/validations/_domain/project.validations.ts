@@ -50,6 +50,19 @@ const hostUrlSchema = (hosts: string[], message: string) => z.string()
   .optional()
   .refine((value) => !value || hosts.some((host) => value.includes(host)), { message });
 
+// a box left empty clears the value; filled, it holds a whole number above zero
+const wholeNumberSchema = z.string()
+  .optional()
+  .refine((value) => !value || (Number.isInteger(Number(value)) && Number(value) > 0), {
+    message: i18n.t('project:project.delivery.invalidWholeNumber'),
+  });
+
+const amountSchema = z.string()
+  .optional()
+  .refine((value) => !value || Number(value) > 0, {
+    message: i18n.t('project:project.delivery.invalidPrice'),
+  });
+
 export const projectSchema = z.object({
   active: z.boolean().optional(),
   // one website, never both
@@ -75,5 +88,12 @@ export const projectSchema = z.object({
   types: z.array(z.string()).min(1),
   platforms: z.array(z.string()).optional(),
   technologies: z.array(z.string()).min(1),
+  // what an Aldaron project delivered: screens per support, lead time and price in euros
+  staticWebsiteScreens: wholeNumberSchema,
+  webAppScreens: wholeNumberSchema,
+  mobileScreens: wholeNumberSchema,
+  backOfficeScreens: wholeNumberSchema,
+  leadTimeWeeks: wholeNumberSchema,
+  price: amountSchema,
   ...translatedProjectFormFieldsSchema.shape,
 });

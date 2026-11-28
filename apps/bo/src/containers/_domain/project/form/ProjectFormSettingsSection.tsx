@@ -3,6 +3,7 @@ import {
 } from '@mui/material';
 import { TargetEnum } from '@shared/types';
 import { useMemo } from 'react';
+import { useWatch } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 
 import CardFormBlock from '@/components/form/CardFormBlock';
@@ -14,6 +15,8 @@ import TextField from '@/components/form/fields/TextField';
 import { SETTINGS_ROW_GAP } from '@/constants/_core/ui.constants';
 import { PROJECT_LINK_DEFAULTS } from '@/constants/_domain/project.constants';
 import { ISelectOption } from '@/types/_core/app.type';
+
+import ProjectFormDeliveryFields from './ProjectFormDeliveryFields';
 
 const classes = {
   /*
@@ -35,6 +38,7 @@ const classes = {
  */
 const ProjectFormSettingsSection = () => {
   const { t } = useTranslation(['common', 'cms', 'project']);
+  const target = useWatch({ name: 'target' });
 
   // a project belongs to one website: the portfolio or Aldaron, never both
   const targetOptions: ISelectOption[] = useMemo(() => [
@@ -62,6 +66,14 @@ const ProjectFormSettingsSection = () => {
           options={targetOptions}
           variant="outlined"
         />
+
+        {/* only the Aldaron website shows what was delivered and at what price */}
+        {target === TargetEnum.AGENCY && (
+          <>
+            <ProjectFormDeliveryFields />
+            <Divider />
+          </>
+        )}
 
         <TextField
           fixedLabel

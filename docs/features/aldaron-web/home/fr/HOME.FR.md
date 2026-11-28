@@ -45,8 +45,8 @@ De haut en bas, la page enchaîne les blocs suivants :
    boutiques d'applications, maintenance optionnelle).
 4. **Déroulé** : quatre étapes numérotées — cadrage gratuit, signature, démonstration, mise en ligne —
    avec la part du prix payée à chacune (40 %, 30 %, 30 %).
-5. **Réalisations** : trois exemples de produits livrés, avec ce qu'ils contiennent (mobile, web,
-   back-office), leur délai en semaines et leur prix.
+5. **Réalisations** : les trois réalisations les plus récentes publiées depuis le back-office, avec leurs
+   supports, leur délai en semaines et leur prix. Le bloc n'apparaît pas tant qu'aucune n'est publiée.
 6. **Simulateur de prix** : un bandeau sombre qui invite à estimer le prix de son produit.
 7. **Parlons de votre produit** : un dernier encart pour demander un devis ferme.
 
@@ -73,9 +73,7 @@ d'ariary). Le choix est mémorisé pour les visites suivantes.
 
 ## Points d'attention / limites actuelles
 
-- Les exemples de réalisations affichent pour l'instant une image de remplacement à la place d'une
-  vraie capture d'écran.
 - Les prix convertis en dollars ou en ariary sont indicatifs : seul le prix en euros fait foi. Si le
   taux du jour ne peut pas être obtenu, un taux de repli est utilisé.
-- Les contenus de la page (textes, prix, exemples) sont fixes : ils ne se modifient pas depuis le
-  back-office.
+- Les textes et les prix de la page sont fixes : ils ne se modifient pas depuis le back-office. Seules
+  les réalisations viennent du back-office.

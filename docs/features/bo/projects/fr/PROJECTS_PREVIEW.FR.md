@@ -35,6 +35,7 @@ permet de passer d'une section à l'autre :
 - **Détails** : nom, titre, description, dates de création et de modification, période du projet (et date
   de suppression le cas échéant).
 - **Classification** : types de projet, plateformes et technologies.
+- **Livraison** (projet publié sur Aldaron) : écrans livrés par support, délai en semaines et prix en euros.
 - **Liens** : société, site web, Youtube, liens, dépôts, liens npm et Codesandbox (chaque adresse est un
   lien cliquable).
 - **SEO** : adresse du projet sur le site public, tags, meta titre et meta description.
@@ -68,3 +69,5 @@ Le bouton **Actions** en haut de la page ouvre un menu :
   n'a pas le droit est refusée (message d'erreur ou page « introuvable »).
 - La période du projet n'est affichée que si les deux dates, début et fin, sont renseignées.
 - La restauration d'une ancienne version du contenu n'est pas branchée pour les projets.
+- Pour un projet publié sur Aldaron, **Voir le site web** ouvre l'adresse du site portfolio, où ce projet
+  n'existe pas.

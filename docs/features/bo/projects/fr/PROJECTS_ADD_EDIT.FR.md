@@ -81,6 +81,9 @@ Desktop, API).
   exclusif : un projet n'est jamais sur les deux sites. Un projet réservé à Aldaron n'apparaît pas sur le
   site portfolio (liste, page du projet, recherche et plan du site). Les projets créés avant ce réglage
   restent sur le portfolio.
+- **Livraison** (seulement pour un projet publié sur Aldaron) : le nombre d'**écrans livrés** pour chaque
+  support (site web statique, application web, mobile, back-office), le **délai** en semaines et le **prix**
+  en euros. C'est ce que la carte du projet affiche sur le site Aldaron ; un champ vide n'y apparaît pas.
 - **Société**, **Site web**, **Youtube** et une **période** (dates de début et de fin).
 - Des listes de **Liens**, **Dépôts** (GitHub, GitLab ou Bitbucket), **Liens npm** et **Liens Codesandbox**,
   à compléter par autant de lignes que nécessaire. Chaque adresse est contrôlée : le site web doit être une
@@ -110,3 +113,5 @@ Desktop, API).
 - Un projet n'a pas de brouillon séparé : il est publié sur le site dès qu'il est actif.
 - Le formulaire ne propose pas encore de restaurer une ancienne version du contenu pour les projets.
 - Il n'y a pas de notification par e-mail à la création d'un projet.
+- Un projet publié sur Aldaron n'a pas de page à lui sur le site : seule sa carte est affichée. L'adresse
+  montrée dans la section SEO ne mène donc à rien pour lui.

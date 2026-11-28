@@ -11,6 +11,7 @@ const meta = {
     eyebrow: 'Delivery',
     summary: 'Meal delivery app for a startup, with a back office to follow orders and couriers.',
     screenshotLabel: 'Product screenshot',
+    screenshotAlt: 'Screenshot of Tsara Livraison',
     facts: [
       { label: 'Platforms', value: 'Mobile · Back office' },
       { label: 'Screens', value: '110 mobile · 20 back office' },
@@ -31,3 +32,5 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const ProjectCard: Story = {};
+
+export const WithScreenshot: Story = { args: { imageUrl: '/images/developer-illustration.jpg' } };

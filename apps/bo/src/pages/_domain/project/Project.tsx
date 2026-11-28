@@ -1,3 +1,4 @@
+import { TargetEnum } from '@shared/types';
 import { PROJECT_SINGLE_IMAGE_FIELDS } from '@shared/validations';
 import { useNavigate } from '@tanstack/react-router';
 import { TextEditorReadOnly } from 'mui-tiptap-editor';
@@ -7,7 +8,8 @@ import {
   FaCheck, FaCheckDouble, FaGithub, FaYoutube,
 } from 'react-icons/fa';
 import {
-  FiClock, FiCodesandbox, FiEdit3, FiFileText, FiGlobe, FiImage, FiLink, FiSearch, FiTag, FiToggleRight,
+  FiClock, FiCodesandbox, FiEdit3, FiFileText, FiGlobe, FiImage, FiLink, FiPackage, FiSearch, FiTag,
+  FiToggleRight,
 } from 'react-icons/fi';
 import { RiNpmjsFill } from 'react-icons/ri';
 import { useSelector, useDispatch } from 'react-redux';
@@ -109,6 +111,22 @@ const Project = () => {
     {
       label: t('project:project.technologies'),
       value: (project.technologies ?? []).join(', '),
+    },
+  ];
+
+  // what an Aldaron project delivered, as its card on the website shows it
+  const deliveryItems: ISelectOption[] = [
+    ...(project.deliverables ?? []).map(({ support, screens }) => ({
+      label: t('project:project.delivery.screens', { support: t(`cms:target.include.${support}`) }),
+      value: String(screens),
+    })),
+    {
+      label: t('project:project.delivery.leadTimeWeeks'),
+      value: String(project.leadTimeWeeks ?? ''),
+    },
+    {
+      label: t('project:project.delivery.price'),
+      value: String(project.price ?? ''),
     },
   ];
 
@@ -223,6 +241,14 @@ const Project = () => {
       icon: <FiTag />,
       content: <Items items={classificationItems} />,
     },
+    ...(project.target === TargetEnum.AGENCY
+      ? [{
+        id: 'delivery',
+        label: t('project:project.delivery.title'),
+        icon: <FiPackage />,
+        content: <Items items={deliveryItems} />,
+      }]
+      : []),
     {
       id: 'links',
       label: t('project:project.links'),

@@ -1,27 +1,33 @@
 'use client';
 
+import { OfferIncludeEnum } from '@shared/types';
 import { useTranslations } from 'next-intl';
 import { useState } from 'react';
 
+import EmptyNotice from '@/components/EmptyNotice';
 import PaginationButtons from '@/components/PaginationButtons';
 import {
   Tabs, TabsContent, TabsCount, TabsList, TabsTrigger,
 } from '@/components/ui/Tabs';
 import Price from '@/containers/currency/Price';
-import { IProject, ProjectSupportType } from '@/types/project.type';
+import { IProject } from '@/types/project.type';
 import { PROJECT_SUPPORTS, PROJECTS_PER_PAGE } from '@/utils/project.constants';
 
-import ProjectCard from './ProjectCard';
+import ProjectCard, { type ProjectFact } from './ProjectCard';
 
 type Props = {
   projects: IProject[];
 };
 
-type Filter = 'all' | ProjectSupportType;
+type Filter = 'all' | OfferIncludeEnum;
+
+const hasSupport = (project: IProject, support: OfferIncludeEnum): boolean =>
+  project.deliverables.some(delivery => delivery.support === support);
 
 /**
  * The delivered projects: a filter by support (with the number of projects of each), the cards of the
- * current page, and the pagination. Changing the filter goes back to the first page.
+ * current page, and the pagination. Changing the filter goes back to the first page. A notice takes
+ * their place while no project is published.
  */
 const ProjectsGallery = ({ projects }: Props) => {
   const t = useTranslations('ProjectsPage');
@@ -30,7 +36,7 @@ const ProjectsGallery = ({ projects }: Props) => {
 
   const filtered = filter === 'all'
     ? projects
-    : projects.filter(project => project.supports.includes(filter));
+    : projects.filter(project => hasSupport(project, filter));
   const pageCount = Math.max(1, Math.ceil(filtered.length / PROJECTS_PER_PAGE));
   // the filter can leave fewer pages than the one the visitor was on
   const currentPage = Math.min(page, pageCount);
@@ -42,7 +48,7 @@ const ProjectsGallery = ({ projects }: Props) => {
     ...PROJECT_SUPPORTS.map(support => ({
       value: support,
       label: t(`supports.${support}`),
-      count: projects.filter(project => project.supports.includes(support)).length,
+      count: projects.filter(project => hasSupport(project, support)).length,
     })),
   ];
 
@@ -50,6 +56,30 @@ const ProjectsGallery = ({ projects }: Props) => {
     setFilter(value as Filter);
     setPage(1);
   };
+
+  // only the facts filled in for the project are listed
+  const getFacts = ({ deliverables, leadTimeWeeks, price }: IProject): ProjectFact[] => [
+    ...(deliverables.length > 0
+      ? [
+        {
+          label: t('facts.supports'),
+          value: deliverables.map(({ support }) => t(`supports.${support}`)).join(' · '),
+        },
+        {
+          label: t('facts.screens'),
+          value: deliverables
+            .map(({ support, screens }) => `${screens} ${t(`supports.${support}`).toLowerCase()}`)
+            .join(' · '),
+        },
+      ]
+      : []),
+    ...(leadTimeWeeks
+      ? [{ label: t('facts.leadTime'), value: t('weeks', { count: leadTimeWeeks }) }]
+      : []),
+    ...(price ? [{ label: t('facts.price'), value: <Price amount={price} /> }] : []),
+  ];
+
+  if (projects.length === 0) return <EmptyNotice>{t('empty')}</EmptyNotice>;
 
   return (
     <Tabs className="grid gap-10" onValueChange={handleFilterChange} value={filter}>
@@ -78,25 +108,13 @@ const ProjectsGallery = ({ projects }: Props) => {
           {visible.map(project => (
             <li className="flex min-w-0" key={project.id}>
               <ProjectCard
-                eyebrow={t(`items.${project.id}.eyebrow`)}
+                eyebrow={project.type && t(`types.${project.type}`)}
+                facts={getFacts(project)}
+                imageUrl={project.imageUrl}
                 name={project.name}
+                screenshotAlt={t('screenshotAlt', { name: project.name })}
                 screenshotLabel={t('screenshot')}
-                summary={t(`items.${project.id}.summary`)}
-                facts={[
-                  {
-                    label: t('facts.supports'),
-                    value: project.supports.map(support => t(`supports.${support}`)).join(' · '),
-                  },
-                  {
-                    label: t('facts.screens'),
-                    value: PROJECT_SUPPORTS
-                      .filter(support => project.screens[support])
-                      .map(support => `${project.screens[support]} ${t(`supports.${support}`).toLowerCase()}`)
-                      .join(' · '),
-                  },
-                  { label: t('facts.leadTime'), value: `${project.weeks} ${t('weeks')}` },
-                  { label: t('facts.price'), value: <Price text={t(`items.${project.id}.price`)} /> },
-                ]}
+                summary={project.summary}
               />
             </li>
           ))}
