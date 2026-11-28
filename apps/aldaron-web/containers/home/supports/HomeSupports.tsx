@@ -12,7 +12,7 @@ const TITLE_ID = 'home-supports-title';
 
 /**
  * What Aldaron builds: one card per support (static site, web app, mobile app, back office) with its
- * price per screen, then the minimum order
+ * starting price, then the minimum order
  */
 const HomeSupports = () => {
   const t = useTranslations('Home.supports');

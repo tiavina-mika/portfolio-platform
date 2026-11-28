@@ -14,7 +14,7 @@
     },
     "supports": {
       "eyebrow": "Ce que nous construisons",
-      "title": "Quatre supports, un prix par écran.",
+      "title": "Quatre supports, un prix fixe.",
       "description": "Une vue distincte compte pour un écran ; ses états et variantes sont inclus.",
       "minimumNote": "Minimum de commande : 1 500 € pour le web, 2 000 € dès qu'il y a du mobile.",
       "items": {
@@ -22,25 +22,25 @@
           "eyebrow": "Web",
           "title": "Site web statique",
           "description": "Portfolio, site vitrine, page de présentation d'un produit, site associatif.",
-          "price": "20 € / écran"
+          "price": "À partir de 1 500 €"
         },
         "2": {
           "eyebrow": "Web",
           "title": "Application web",
           "description": "SaaS, tableau de bord, espace client, plateforme de réservation, outil interne.",
-          "price": "14 à 24 € / écran"
+          "price": "À partir de 1 500 €"
         },
         "3": {
           "eyebrow": "Mobile",
           "title": "Application mobile",
           "description": "Application iOS et Android, publiée sur l'App Store et Google Play.",
-          "price": "20 € / écran"
+          "price": "À partir de 2 000 €"
         },
         "4": {
           "eyebrow": "Administration",
           "title": "Back-office",
           "description": "Gestion des contenus, des utilisateurs et des commandes, modération, statistiques, exports.",
-          "price": "30 € / écran"
+          "price": "À partir de 450 €"
         }
       }
     },
