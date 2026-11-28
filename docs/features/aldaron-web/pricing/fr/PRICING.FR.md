@@ -37,16 +37,16 @@ De haut en bas, la page enchaîne les blocs suivants :
 1. **L'en-tête** : le titre « Le prix de votre produit, écran par écran. », une phrase d'explication,
    deux boutons (**« Demander un devis »** et **« Estimer mon prix »**) et trois repères : à partir de
    1 500 €, prix fixe à la signature, 30 jours de correction de bugs.
-2. **Tarifs** : trois cartes. « Site ou application web » à partir de 1 500 €, « Mobile » à partir de
-   2 000 € (la carte mise en avant, en sombre) et « Back-office » à 30 € par écran. Une note précise
-   qu'une vue distincte compte pour un écran, et qu'au-delà de 15 000 € le prix est fixé ensemble lors
-   du cadrage.
+2. **Tarifs** : trois cartes, chacune avec la liste de ce que son prix couvre. « Site ou application web »
+   à partir de 1 500 €, « Mobile » à partir de 2 000 € (la carte mise en avant, en sombre) et
+   « Back-office » à partir de 450 € (30 € par écran, 15 écrans minimum). Sous les cartes, le lien
+   **« Voir plus »** descend jusqu'aux règles.
 3. **Déroulé** : six étapes numérotées, du cadrage gratuit à la maintenance optionnelle, avec les
    moments de paiement (40 % à la signature, 30 % à la démonstration, 30 % à la mise en ligne).
 4. **Simulateur de prix** : un bloc sombre et le bouton **« Ouvrir le simulateur »**.
-5. **Exemples** : cinq cas types (site vitrine, première version d'un SaaS, application mobile simple,
-   application mobile avec back-office, produit web et mobile avec paiement), chacun avec son contenu et
-   son prix.
+5. **Exemples** : quatre cas types (première version d'un SaaS, MVP avec back-office simple, application
+   mobile avec back-office complexe, produit web et mobile avec paiement), chacun avec son contenu et son
+   prix. Ce sont les mêmes que les exemples en un clic du simulateur.
 6. **Options** : ce qui s'ajoute au prix des écrans (maquettes si elles ne sont pas fournies, paiement en
    ligne, discussion instantanée), chacune avec son prix.
 7. **Règles** : huit cartes (prix fixe, paiement en 3 échéances, minimum de commande, interface riche,
@@ -75,7 +75,7 @@ Les boutons **« Demander un devis »** ouvrent la page de contact.
 
 - Un fondateur veut savoir à partir de quel budget il peut lancer son produit : il lit les trois repères
   de l'en-tête et le minimum de commande.
-- Un visiteur compare son besoin aux cinq exemples pour situer son budget.
+- Un visiteur compare son besoin aux quatre exemples pour situer son budget.
 - Un visiteur à Madagascar affiche les prix en ariary pour les comparer à son budget.
 
 ## Points d'attention / limites actuelles

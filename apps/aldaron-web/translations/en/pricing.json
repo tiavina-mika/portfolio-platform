@@ -22,26 +22,37 @@
     },
     "plans": {
       "eyebrow": "Pricing",
-      "title": "A price per screen, by platform",
-      "note": "A distinct view counts as one screen; its states and variants are included. Above €15,000, the price is set together during scoping.",
+      "title": "A starting price per platform, then a price per screen",
+      "more": "See more",
       "items": [
         {
           "eyebrow": "From",
           "title": "Website or web app",
           "price": "€1,500",
-          "description": "€20 per screen for a static site, €14 for a simple web app, €24 for a rich interface."
+          "features": [
+            "€20 per screen for a static site",
+            "€14 for a simple web app",
+            "€24 for a rich interface"
+          ]
         },
         {
           "eyebrow": "From",
           "title": "Mobile",
           "price": "€2,000",
-          "description": "€20 per screen, iOS and Android. Publication on the App Store and Google Play included."
+          "features": [
+            "Then €20 per screen, iOS and Android",
+            "Publication on the App Store and Google Play included"
+          ]
         },
         {
-          "eyebrow": "Per screen",
+          "eyebrow": "From",
           "title": "Back office",
-          "price": "€30",
-          "description": "1.5 times the price of a screen: content, users, orders, moderation, statistics, exports."
+          "price": "€450",
+          "features": [
+            "Then €30 per screen",
+            "15 screens minimum",
+            "Content, users, orders, moderation, statistics, exports"
+          ]
         }
       ]
     },
@@ -83,32 +94,27 @@
     },
     "examples": {
       "eyebrow": "Examples",
-      "title": "Five cases",
+      "title": "Four cases",
       "items": [
         {
-          "title": "Showcase website",
-          "detail": "A mockup · up to 60 web screens",
-          "price": "€1,500"
-        },
-        {
           "title": "First version of a SaaS",
-          "detail": "A mockup · simple 50-screen web app · 15-screen back office",
+          "detail": "An idea · simple 30-screen web app · 15-screen back office",
           "price": "€1,500"
         },
         {
-          "title": "Simple mobile app",
-          "detail": "A mockup · up to 100 mobile screens",
+          "title": "MVP with a simple back office",
+          "detail": "A requirements document · 40 mobile screens · 15-screen back office",
           "price": "€2,000"
         },
         {
-          "title": "Mobile app with back office",
-          "detail": "A mockup · 60 mobile screens · 25-screen back office",
-          "price": "€2,000"
+          "title": "Mobile app with a complex back office",
+          "detail": "A mockup · 180 mobile screens · 40-screen back office · highly business-specific",
+          "price": "€8,400"
         },
         {
           "title": "Web and mobile product with payment",
-          "detail": "A mockup · 40 web screens · 60 mobile screens · online payment",
-          "price": "€2,500"
+          "detail": "A requirements document · 140 web screens · 140 mobile screens · 15-screen back office · online payment",
+          "price": "€8,400"
         }
       ]
     },

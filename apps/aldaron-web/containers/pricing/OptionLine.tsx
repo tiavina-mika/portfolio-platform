@@ -30,8 +30,8 @@ const OptionLine = ({ label, description, price }: Props) => (
   >
     <div className="grid gap-1">
       <b className="text-[17px] leading-[1.3] font-semibold">{label}</b>
-      <span className="max-w-[60ch] text-[15px] leading-normal text-pretty text-muted-foreground">
-        {description}
+      <span className="max-w-[60ch] text-[15px] leading-[1.5] text-pretty text-muted-foreground">
+        <Price text={description} />
       </span>
     </div>
     <span

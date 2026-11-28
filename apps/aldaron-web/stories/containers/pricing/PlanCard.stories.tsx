@@ -16,7 +16,7 @@ const meta = {
     eyebrow: 'From',
     title: 'Website or web app',
     price: '€1,500',
-    description: '€25 per screen for a static site, €18 for a simple web app, €30 for a rich interface.',
+    features: ['€20 per screen for a static site', '€14 for a simple web app', '€24 for a rich interface'],
     variant: 'default',
   },
   decorators: [
@@ -37,8 +37,11 @@ export const Inverted: Story = {
   args: {
     eyebrow: 'From',
     title: 'Mobile',
-    price: '€2,500',
-    description: '€25 per screen, iOS and Android. Publication on the App Store and Google Play included.',
+    price: '€2,000',
+    features: [
+      'Then €20 per screen, iOS and Android',
+      'Publication on the App Store and Google Play included',
+    ],
     variant: 'inverted',
   },
 };

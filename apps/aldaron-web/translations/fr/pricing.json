@@ -22,26 +22,37 @@
     },
     "plans": {
       "eyebrow": "Tarifs",
-      "title": "Un prix par écran, selon le support",
-      "note": "Une vue distincte compte pour un écran ; ses états et variantes sont inclus. Au-delà de 15 000 €, le prix est fixé ensemble lors du cadrage.",
+      "title": "Un prix de départ par support, puis un prix par écran",
+      "more": "Voir plus",
       "items": [
         {
           "eyebrow": "À partir de",
           "title": "Site ou application web",
           "price": "1 500 €",
-          "description": "20 € par écran pour un site statique, 14 € pour une application web simple, 24 € pour une interface riche."
+          "features": [
+            "20 € par écran pour un site statique",
+            "14 € pour une application web simple",
+            "24 € pour une interface riche"
+          ]
         },
         {
           "eyebrow": "À partir de",
           "title": "Mobile",
           "price": "2 000 €",
-          "description": "20 € par écran, iOS et Android. Publication sur l'App Store et Google Play comprise."
+          "features": [
+            "Puis 20 € par écran, iOS et Android",
+            "Publication sur l'App Store et Google Play comprise"
+          ]
         },
         {
-          "eyebrow": "Par écran",
+          "eyebrow": "À partir de",
           "title": "Back-office",
-          "price": "30 €",
-          "description": "1,5 fois le prix d'un écran : contenus, utilisateurs, commandes, modération, statistiques, exports."
+          "price": "450 €",
+          "features": [
+            "Puis 30 € par écran",
+            "15 écrans minimum",
+            "Contenus, utilisateurs, commandes, modération, statistiques, exports"
+          ]
         }
       ]
     },
@@ -83,32 +94,27 @@
     },
     "examples": {
       "eyebrow": "Exemples",
-      "title": "Cinq cas",
+      "title": "Quatre cas",
       "items": [
         {
-          "title": "Site vitrine",
-          "detail": "Une maquette · jusqu'à 60 écrans web",
-          "price": "1 500 €"
-        },
-        {
           "title": "Première version d'un SaaS",
-          "detail": "Une maquette · application web simple de 50 écrans · back-office de 15 écrans",
+          "detail": "Une idée · application web simple de 30 écrans · back-office de 15 écrans",
           "price": "1 500 €"
         },
         {
-          "title": "Application mobile simple",
-          "detail": "Une maquette · jusqu'à 100 écrans mobile",
+          "title": "MVP avec back-office simple",
+          "detail": "Un cahier des charges · 40 écrans mobile · back-office de 15 écrans",
           "price": "2 000 €"
         },
         {
-          "title": "Application mobile avec back-office",
-          "detail": "Une maquette · 60 écrans mobile · back-office de 25 écrans",
-          "price": "2 000 €"
+          "title": "Application mobile avec back-office complexe",
+          "detail": "Une maquette · 180 écrans mobile · back-office de 40 écrans · complexité très métier",
+          "price": "8 400 €"
         },
         {
           "title": "Produit web et mobile avec paiement",
-          "detail": "Une maquette · 40 écrans web · 60 écrans mobile · paiement en ligne",
-          "price": "2 500 €"
+          "detail": "Un cahier des charges · 140 écrans web · 140 écrans mobile · back-office de 15 écrans · paiement en ligne",
+          "price": "8 400 €"
         }
       ]
     },
