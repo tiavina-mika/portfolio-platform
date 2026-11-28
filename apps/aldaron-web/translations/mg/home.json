@@ -14,7 +14,7 @@
     },
     "supports": {
       "eyebrow": "Izay ataonay",
-      "title": "Fitaovana efatra, vidiny isaky ny efijery.",
+      "title": "Fitaovana efatra, vidiny raikitra.",
       "description": "Efijery iray ny fijery tsirairay ; tafiditra ao aminy ny toe-javatra sy ny endriny samihafa.",
       "minimumNote": "Kaomandy farany ambany : 1 500 € ho an'ny web, 2 000 € raha misy finday.",
       "items": {
@@ -22,25 +22,25 @@
           "eyebrow": "Web",
           "title": "Tranonkala static",
           "description": "Portfolio, tranonkala fampisehoana, pejy fampahafantarana vokatra, tranonkala fikambanana.",
-          "price": "20 € / efijery"
+          "price": "Manomboka amin'ny 1 500 €"
         },
         "2": {
           "eyebrow": "Web",
           "title": "Application web",
           "description": "SaaS, tableau de bord, toerana ho an'ny mpanjifa, sehatra famandrihana, fitaovana anatiny.",
-          "price": "14 hatramin'ny 24 € / efijery"
+          "price": "Manomboka amin'ny 1 500 €"
         },
         "3": {
           "eyebrow": "Finday",
           "title": "Application finday",
           "description": "Application iOS sy Android, avoaka ao amin'ny App Store sy Google Play.",
-          "price": "20 € / efijery"
+          "price": "Manomboka amin'ny 2 000 €"
         },
         "4": {
           "eyebrow": "Fitantanana",
           "title": "Back-office",
           "description": "Fitantanana votoaty, mpampiasa ary kaomandy, fanaraha-maso, antontan'isa, fanondranana.",
-          "price": "30 € / efijery"
+          "price": "Manomboka amin'ny 450 €"
         }
       }
     },
