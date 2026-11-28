@@ -31,3 +31,9 @@ export const Inverted: Story = {
 };
 
 export const Stacked: Story = { args: { layout: 'stacked' } };
+
+export const Block: Story = { args: { layout: 'block' } };
+
+export const BlockInverted: Story = {
+  args: { ...Inverted.args, layout: 'block' },
+};

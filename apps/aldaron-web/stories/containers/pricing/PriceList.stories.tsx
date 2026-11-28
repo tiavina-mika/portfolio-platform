@@ -18,16 +18,20 @@ export const Quotes: Story = {
   args: {
     children: (
       <>
-        <QuoteLine detail="A mockup · up to 60 web screens" price="€1,500" title="Showcase website" />
         <QuoteLine
-          detail="A mockup · 60 mobile screens · 25-screen back office"
-          price="€2,500"
-          title="Mobile app with back office"
+          detail="An idea · simple 30-screen web app · 15-screen back office"
+          price="€1,500"
+          title="First version of a SaaS"
         />
         <QuoteLine
-          detail="A mockup · 40 web screens · 60 mobile screens · online payment"
-          price="€3,000"
-          title="Web and mobile product with payment"
+          detail="A requirements document · 40 mobile screens · 15-screen back office"
+          price="€2,000"
+          title="MVP with a simple back office"
+        />
+        <QuoteLine
+          detail="A mockup · 180 mobile screens · 40-screen back office · highly business-specific"
+          price="€8,400"
+          title="Mobile app with a complex back office"
         />
       </>
     ),

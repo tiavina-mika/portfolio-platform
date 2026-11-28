@@ -22,26 +22,37 @@
     },
     "plans": {
       "eyebrow": "Vidiny",
-      "title": "Vidiny isaky ny efijery, araka ny fitaovana",
-      "note": "Efijery iray ny fijery tsirairay ; tafiditra ao aminy ny toe-javatra sy ny endriny samihafa. Mihoatra ny 15 000 €, raikitra miaraka mandritra ny fandrafetana ny vidiny.",
+      "title": "Vidiny fanombohana isaky ny fitaovana, avy eo vidiny isaky ny efijery",
+      "more": "Hijery bebe kokoa",
       "items": [
         {
           "eyebrow": "Manomboka amin'ny",
           "title": "Tranonkala na application web",
           "price": "1 500 €",
-          "description": "20 € isaky ny efijery ho an'ny tranonkala static, 14 € ho an'ny application web tsotra, 24 € ho an'ny interface be fiasa."
+          "features": [
+            "20 € isaky ny efijery ho an'ny tranonkala static",
+            "14 € ho an'ny application web tsotra",
+            "24 € ho an'ny interface be fiasa"
+          ]
         },
         {
           "eyebrow": "Manomboka amin'ny",
           "title": "Finday",
           "price": "2 000 €",
-          "description": "20 € isaky ny efijery, iOS sy Android. Tafiditra ny famoahana ao amin'ny App Store sy Google Play."
+          "features": [
+            "Avy eo 20 € isaky ny efijery, iOS sy Android",
+            "Tafiditra ny famoahana ao amin'ny App Store sy Google Play"
+          ]
         },
         {
-          "eyebrow": "Isaky ny efijery",
+          "eyebrow": "Manomboka amin'ny",
           "title": "Back-office",
-          "price": "30 €",
-          "description": "Avo 1,5 heny noho ny vidin'ny efijery iray : votoaty, mpampiasa, kaomandy, fanaraha-maso, antontan'isa, fanondranana."
+          "price": "450 €",
+          "features": [
+            "Avy eo 30 € isaky ny efijery",
+            "Efijery 15 farafahakeliny",
+            "Votoaty, mpampiasa, kaomandy, fanaraha-maso, antontan'isa, fanondranana"
+          ]
         }
       ]
     },
@@ -83,32 +94,27 @@
     },
     "examples": {
       "eyebrow": "Ohatra",
-      "title": "Tranga dimy",
+      "title": "Tranga efatra",
       "items": [
         {
-          "title": "Tranonkala fampisehoana",
-          "detail": "Maquette iray · efijery web hatramin'ny 60",
-          "price": "1 500 €"
-        },
-        {
           "title": "Kinova voalohany an'ny SaaS",
-          "detail": "Maquette iray · application web tsotra misy efijery 50 · back-office misy efijery 15",
+          "detail": "Hevitra · application web tsotra misy efijery 30 · back-office misy efijery 15",
           "price": "1 500 €"
         },
         {
-          "title": "Application finday tsotra",
-          "detail": "Maquette iray · efijery finday hatramin'ny 100",
+          "title": "MVP misy back-office tsotra",
+          "detail": "Taratasy fepetra · efijery finday 40 · back-office misy efijery 15",
           "price": "2 000 €"
         },
         {
-          "title": "Application finday misy back-office",
-          "detail": "Maquette iray · efijery finday 60 · back-office misy efijery 25",
-          "price": "2 000 €"
+          "title": "Application finday misy back-office sarotra",
+          "detail": "Maketa · efijery finday 180 · back-office misy efijery 40 · mifototra tsara amin'ny asa",
+          "price": "8 400 €"
         },
         {
           "title": "Vokatra web sy finday misy fandoavam-bola",
-          "detail": "Maquette iray · efijery web 40 · efijery finday 60 · fandoavam-bola an-tserasera",
-          "price": "2 500 €"
+          "detail": "Taratasy fepetra · efijery web 140 · efijery finday 140 · back-office misy efijery 15 · fandoavam-bola an-tserasera",
+          "price": "8 400 €"
         }
       ]
     },

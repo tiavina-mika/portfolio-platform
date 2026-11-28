@@ -28,6 +28,15 @@ export const PAGINATION = {
   perPage: 12,
 };
 
+/*
+ * The title of a marketing section that grows with the width of the screen, from 28px to 44px. The `md`
+ * variant is repeated to replace the one of the title scale.
+ */
+export const FLUID_SECTION_TITLE_CLASS_NAME = `
+  text-[length:clamp(28px,6vw,44px)] leading-[1.05] tracking-[-0.03em]
+  md:text-[length:clamp(28px,6vw,44px)] md:leading-[1.05]
+`;
+
 // number of pages previewed for each level-3 subcategory shown inline on its level-2 parent's page
 export const CATEGORY_SUBCATEGORY_PAGES_PREVIEW_LIMIT = 3;
 

@@ -21,7 +21,14 @@ const StepCard = ({ number, title, description }: Props) => (
         {String(number).padStart(2, '0')}
       </span>
       <CardTitle gutterBottom={false} level={3}>{title}</CardTitle>
-      <CardDescription className="mt-0">{description}</CardDescription>
+      <CardDescription className={`
+        mt-0 text-[15px] leading-[1.5] text-pretty
+        max-md:leading-[1.5]
+        md:text-[15px]
+      `}
+      >
+        {description}
+      </CardDescription>
     </CardContent>
   </Card>
 );
